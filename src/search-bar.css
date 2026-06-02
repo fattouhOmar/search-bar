@@ -1,0 +1,54 @@
+/* Container for the search bar and results */
+.search-container {
+  max-width: 600px;       /* Limit width for readability */
+  margin: 40px auto;      /* Center horizontally with spacing */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;            /* Dark text color */
+}
+
+/* Heading above the search bar */
+.search-container h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* Search input styling */
+.search-container input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+
+.results-count {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.results-list {
+  list-style: none;
+  padding: 0;
+}
+
+.results-list li {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.results-list h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.results-list small {
+  color: #888;
+}
+
+.highlight {
+  background-color: yellow; 
+  font-weight: bold;
+}
